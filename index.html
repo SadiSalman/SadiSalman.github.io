@@ -76,13 +76,11 @@
       </div>
       <div class="col-right">
         <h1 class="section-title">About <span>me</span></h1>
-        <h2>CS Undergraduate</h2>
-        <p style="text-align: justify;">I am a Computer Science student at AIUB. 
-          I have been focusing on Machine Learning, and Artificial Intelligence. 
-          I am also skilled in using Git and GitHub for version control and collaboration on software projects. 
-          Currently, I am working on my Python efficiency to to build a strong foundation in ML. 
-          In addition to my academic pursuits, I am a member of AIUB Community of Engineering Students (ACES). 
-          I am always eager to collaborate on innovative projects and research initiatives.</p>
+        <h2>CS Undergraduate | Data Science & Analytics</h2>
+        <p style="text-align: justify;">I am a final-year Computer Science and Engineering undergraduate at American International University-Bangladesh (AIUB) with a CGPA of 3.96/4.00. 
+          I have hands-on experience in data analysis, data preprocessing, SQL data warehousing, machine learning, and natural language processing. 
+          Skilled in Python, R, SQL, T-SQL, Pandas, NumPy, Scikit-learn, PyTorch, and Power BI, I am also expanding my workflow in Databricks and cloud analytics. 
+          In addition to authoring IEEE research on lightweight vision models, I am an active member of the AIUB Computer Club and AIUB Community of Engineering Students (ACES).</p>
         <a href="https://drive.google.com/drive/u/0/folders/1IeMhYijQ0-2wCVaBWc7gCFrnyTX_UFfA" class="cta">Download Resume</a>
       </div>
     </div>
@@ -98,30 +96,27 @@
       <div class="skill-bottom">
         <div class="skill-item">
           <div class="icon"><img src="./img/web-coding.png" /></div>
-          <h2>Programming Languages</h2>
-          <p>Backend: C++, C#, Java, Python, SQL.</p>
-          <p>Frontend: HTML, CSS.</p>
+          <h2>Programming & Web</h2>
+          <p>Languages: Python, R, SQL, C++, C#, Java, JavaScript, PHP.</p>
+          <p>Web & Desktop: FastAPI, REST APIs, AJAX, HTML5, CSS3, Bootstrap, Windows Forms (.NET).</p>
         </div>
         <div class="skill-item">
           <div class="icon"><img src="./img/methodologies.png" /></div>
-          <h2>Technical Skills</h2>
-          <p>Basic Web Development</p>
-          <p>Database Management</p>
-          <p>Object-Oriented Programming (OOP)</p>
-          <p>.Net Framework</p>
+          <h2>Data Engineering & DBs</h2>
+          <p>Databases: SQL Server (T-SQL, SSMS), MySQL, PostgreSQL, Oracle SQL, MongoDB, SQLite.</p>
+          <p>Architecture: Medallion Architecture, Star Schema, ETL Pipelines, SCD Type 2, Databricks.</p>
         </div>
         <div class="skill-item">
           <div class="icon"><img src="./img/project-management.png" /></div>
-          <h2>Project Management</h2>
-          <p>Version Control using Git and GitHub.</p>
-          <p>Documenting.</p>
+          <h2>Data Science & ML</h2>
+          <p>Analytics: Pandas, NumPy, Seaborn, ggplot2, Power BI, RStudio, MS Excel.</p>
+          <p>ML & AI: PyTorch, TensorFlow/Keras, Transformers, Scikit-learn, NLTK, Gensim, Explainable AI.</p>
         </div>
         <div class="skill-item">
           <div class="icon"><img src="./img/miscellaneous.png" /></div>
-          <h2>Miscellaneous</h2>
-          <p>Electronic Device & Circuit Designing</p>
-          <p>DSA Based Problem-Solving (CP)</p>
-          <p></p>
+          <h2>Tools & Concepts</h2>
+          <p>Tools: Git & GitHub, Figma, Notion, Trello, Draw.io, GitHub Copilot, Claude Code.</p>
+          <p>Concepts: OOP, MVC Architecture, Scrum (Agile), Data Structures & Algorithms.</p>
         </div>
       </div>
     </div>
@@ -139,105 +134,115 @@
       <!-- Project Item 1 -->
       <div class="project-item">
         <div class="project-info">
-          <h1>Restaurant Management System</h1>
-          <h2>Made with: Java, Java GUI</h2>
-          <p>
-            The Restaurant Management System is a program that makes running a restaurant easier. 
-            Owners can keep track of their staff, customers, orders, and money. 
-            Employees can handle orders, update the menu, and take payments. 
-            Customers can place orders, pay, and see their past purchases.
+          <h1>Enterprise CRM and ERP Data Warehouse (DWhouse)</h1>
+          <h2>Made with: SQL Server, T-SQL, ETL, Star Schema</h2>
+          <p style="text-align: justify;">
+            Built a three-layer Medallion data warehouse (Bronze, Silver, Gold) in SQL Server using T-SQL and automated ETL stored procedures with BULK INSERT to ingest raw CRM and ERP CSV files. 
+            Cleaned and standardized records by deduplicating customers, fixing invalid dates, and recalculating missing sales values. 
+            Modeled a Star Schema (fact_sales, dim_customers, dim_products) with surrogate keys, SCD Type 2 history tracking, and SQL data quality validation scripts.
           </p>
-          <a href="https://github.com/SadiSalman/Restaurant-Management-System" class="project-link">Source Code</a>
+          <a href="https://github.com/SadiSalman/sql-data-warehouse-project" class="project-link">Source Code</a>
         </div>
         <div class="project-img">
-          <img src="./img/rms.png" alt="Restaurant Management System">
+          <img src="./img/dwhouse.png" alt="Enterprise CRM and ERP Data Warehouse">
         </div>
       </div>
 
       <!-- Project Item 2 -->
         <div class="project-item">
           <div class="project-info">
-            <h1>Poultry Farm Management System</h1>
-            <h2>Made With: Oracle SQL, Java</h2>
+            <h1>Book Bestseller Rank Prediction</h1>
+            <h2>Made with: R, RStudio, rvest, caret, randomForest, ggplot2</h2>
             <p style="text-align: justify;">
-              The Poultry Farm Management System is a database project designed to help run a poultry farm efficiently. 
-              It stores and organizes information about birds, feed, daily activities, and farm expenses. 
-              Java is used to display the database queries in a user-friendly way. 
-              This system helps farm owners track their inventory, monitor bird health, manage employees, and handle finances. 
-              By reducing manual work and errors, it saves time and improves the overall management of the farm.
+              Scraped 30 Book Owls BD webpages in parallel using rvest and future.apply, cleaning 967 book records through regex parsing, percentile outlier capping, log1p scaling, and multi-genre dummy encoding. 
+              Benchmarked Random Forest against Linear Regression to predict bestseller rank, achieving R² ≈ 0.68 versus ≤ 0.13 for linear regression, and visualized price distributions, genre trends, and model errors with ggplot2.
             </p>
-            <a href="https://drive.google.com/drive/folders/1jqQynw6gNwhzT1jVcshRzN6BpOum554w?usp=drive_link" class="project-link">View Project</a>
+            <a href="https://github.com/SadiSalman/Intro-To-Data-Science2526/tree/main/Bookshop-Trends" class="project-link">Source Code</a>
           </div>
           <div class="project-img">
-            <img src="./img/pfms.png" alt="Poultry Farm Management System">
+            <img src="./img/bookshop.png" alt="Book Bestseller Rank Prediction">
           </div>
         </div>
 
         <!-- Project Item 3 -->
         <div class="project-item">
           <div class="project-info">
-            <h1>Terminal Based Minesweeper Game</h1>
-            <h2>Made with: Python</h2>
+            <h1>CineSent: Movie Review Sentiment Classification</h1>
+            <h2>Made with: Python, scikit-learn, NLTK, Gensim, Pandas, NumPy</h2>
             <p style="text-align: justify;">
-              This Python-based Minesweeper game brings the classic puzzle to life in a console-friendly version. 
-              Players are asked to clear a grid while avoiding hidden mines scattered across the board. 
-              The game features dynamic grid creation and recursive reveal functionality.
+              Built a leakage-free NLP sentiment classification pipeline on 49,582 deduplicated IMDb movie reviews using a 70/15/15 train/validation/test split. 
+              Selected WordNet lemmatization over Porter stemming via validation Macro-F1 and fitted Bag-of-Words, TF-IDF, and 100-dimensional Word2Vec representations, achieving 89.46% test accuracy and 0.8946 Macro-F1 with TF-IDF + Logistic Regression.
             </p>
-            <a href="https://github.com/SadiSalman/Minesweeper" class="project-link">Source Code</a>
+            <a href="https://github.com/SadiSalman/NLP-Fall-2026-2027/tree/main/MidTerm_Project" class="project-link">Source Code</a>
           </div>
           <div class="project-img">
-            <img src="./img/tbms.png" alt="Terminal Based Minesweeper Game">
+            <img src="./img/cinesent.png" alt="CineSent Movie Review Sentiment Classification">
           </div>
         </div>
 
         <!-- Project Item 4 -->
         <div class="project-item">
           <div class="project-info">
-            <h1>Passive High-Pass Filter</h1>
-            <h2>Components used: Resistor, Capacitor, Power supply, Oscilloscope</h2>
-            <h2>Virtually Represented with: NI Multisim</h2>
+            <h1>QuizForge: Online Quiz and Examination Platform</h1>
+            <h2>Made with: PHP, MySQL (MySQLi), JavaScript (AJAX, Fetch API), Bootstrap</h2>
             <p style="text-align: justify;">
-              A passive high-pass filter circuit is composed of resistors and capacitors. 
-              The capacitor's reactance decreases with increasing frequency, allowing higher frequency signals to pass through. 
-              The resistor and capacitor together set the cutoff frequency, enabling the filtration of lower frequencies.
+              Developed the student quiz dashboard, interactive exam-taking interface, and automated grading backend within a 5-member MVC web application. 
+              Implemented AJAX/Fetch API, JSON, PHP sessions, and MySQLi queries to render published quizzes, block duplicate attempts, and auto-grade submissions, alongside a real-time countdown timer that automatically submits answers upon expiration.
             </p>
-            <a href="https://drive.google.com/drive/folders/1hnZFaV1MOGTSo9c6F3lPdP2s8XapJ-Se?usp=drive_link" class="project-link">View Project</a>
+            <a href="https://github.com/Tipto-Ghosh/WebtechProjectGroup-5" class="project-link">Source Code</a>
           </div>
           <div class="project-img">
-            <img src="./img/phpf.png" alt="Passive High-Pass Filter">
+            <img src="./img/quizforge.png" alt="QuizForge Online Quiz and Examination Platform">
           </div>
         </div>
 
         <!-- Project Item 5 -->
         <div class="project-item">
           <div class="project-info">
-            <h1>StoreScores</h1>
-            <h2>A Centralized Review Platform for E-Commerce in Bangladesh</h2>
+            <h1>StoreScores: Online Shop Reviewing System</h1>
+            <h2>Made with: C#, .NET Windows Forms, Microsoft SQL Server, OOP</h2>
             <p style="text-align: justify;">
-              This study examines consumer attitudes toward online shopping and explores the potential effectiveness of a centralized 
-              review platform. StoreScores is designed to enhance transparency and credibility. 
-              It supports the idea of a system that allows customers to rate, review, and verify sellers. 
-              The implementation of StoreScores could significantly contribute to a safer and more transparent e-commerce environment in Bangladesh.
+              Built a role-based C# Windows Forms desktop application and normalized SQL Server relational schema for rating, reviewing, and reporting online shops across Admin, Moderator, Shop Admin, and Regular User workflows. 
+              Implemented full CRUD operations and SQL queries for user/role management, shop and product listings, review submissions, abuse reporting, and premium subscription tracking.
             </p>
-            <a href="https://drive.google.com/file/d/133ZpDI6T0Mus7UIoaqLyo9YhR1QQS0yT/view?usp=drive_link" class="project-link">View Project</a>
+            <a href="https://github.com/SadiSalman/StoreScores" class="project-link">Source Code</a>
           </div>
           <div class="project-img">
-            <img src="./img/StoreScores.png" alt="StoreScores">
+            <img src="./img/stsc.png" alt="StoreScores Online Shop Reviewing System">
           </div>
         </div>
 
         <!-- Project Item 6 -->
         <div class="project-item">
           <div class="project-info">
-            <h1>StoreScores</h1>
+            <h1>CampusRyde: University Ride-Sharing Platform</h1>
+            <h2>Made with: Scrum (Agile), SRS, RTM, UML, Figma, Draw.io, Notion, Trello, Git</h2>
             <p style="text-align: justify;">
-              StoreScores is a web application designed to provide a centralized platform for users to share and read reviews about various e-commerce platforms in Bangladesh. 
-              It aims to enhance the online shopping experience by offering insights into the quality of service, product availability, and customer satisfaction across different stores.
+              Authored the project proposal, Scrum sprint plan, Software Requirements Specification (SRS), user stories, and Requirement Traceability Matrix across five roles: passenger, rider, admin, campus security, and community moderator. 
+              Created Use Case, Class, and Activity diagrams in Draw.io, designed UI screens in Figma for ride matching, GPS tracking, fare splitting, and SOS alerts, and managed tasks and Git branches with pull request reviews and QA test cases.
             </p>
-            <a href="https://github.com/SadiSalman/StoreScores" class="project-link">View Project</a>
+            <a href="https://github.com/prottoy94/project-simulator--G2" class="project-link">View Project</a>
           </div>
           <div class="project-img">
-            <img src="./img/stsc.png" alt="StoreScores">
+            <img src="./img/CampusRyde.png" alt="CampusRyde University Ride-Sharing Platform">
+          </div>
+        </div>
+
+        <!-- Project Item 1 -->
+        <div class="project-item">
+          <div class="project-info">
+            <h1>Restaurant Management System</h1>
+            <h2>Made with: Java, Java GUI</h2>
+            <p>
+              The Restaurant Management System is a program that makes running a restaurant easier. 
+              Owners can keep track of their staff, customers, orders, and money. 
+              Employees can handle orders, update the menu, and take payments. 
+              Customers can place orders, pay, and see their past purchases.
+            </p>
+            <a href="https://github.com/SadiSalman/Restaurant-Management-System" class="project-link">Source Code</a>
+          </div>
+          <div class="project-img">
+            <img src="./img/rms.png" alt="Restaurant Management System">
           </div>
         </div>
       </div>
@@ -247,9 +252,9 @@
 
   <!-- Experience Section -->
   <section class="experience-section" id="experience">
-    <h1 class="section-title"><span>Ex</span>perience</h1>
-    <h3><strong>N/A</strong></h3>
-      </div>
+    <h1 class="section-title"><span>EXPERI</span>ENCE</h1>
+    <div style="max-width: 900px; margin: 0 auto; text-align: left; padding: 0 20px;">
+      <p align = "center" fontsize="300px;"><strong>N/A</strong></p>
     </div>
   </section>
   <!-- End Experience Section -->
@@ -261,25 +266,27 @@
       <div class="education-container">
           <div class="education-box">
               <h3>S.S.C.</h3>
-              <p><strong>Institution:</strong> Narikel Baria M.L. High School</p>
+              <p><strong>Institution:</strong> Narikel Baria High School</p>
               <p><strong>Group:</strong> Science</p>
+              <p><strong>GPA:</strong> 5.00 / 5.00</p>
               <p><strong>Passing Year:</strong> 2020</p>
               <button onclick="showPopupForCred()" class="credentials-btn">See Credentials</button>
           </div>
           
           <div class="education-box">
               <h3>H.S.C.</h3>
-              <p><strong>Institution:</strong> Government Science College</p>
+              <p><strong>Institution:</strong> Govt. Science College</p>
               <p><strong>Group:</strong> Science</p>
+              <p><strong>GPA:</strong> 5.00 / 5.00</p>
               <p><strong>Passing Year:</strong> 2022</p>
               <button onclick="showPopupForCred()" class="credentials-btn">See Credentials</button>
           </div>
   
           <div class="education-box">
               <h3>Bachelor's</h3>
-              <p><strong>University:</strong> American International University Bangladesh</p>
-              <p><strong>Field of Study:</strong> Computer Science</p>
-              <p><strong>CGPA:</strong> 3.97</p>
+              <p><strong>University:</strong> American International University-Bangladesh (AIUB)</p>
+              <p><strong>Field of Study:</strong> B.Sc. in Computer Science and Engineering</p>
+              <p><strong>CGPA:</strong> 3.96 / 4.00</p>
               <p><strong>Expected Graduation:</strong> 2027</p>
               <button onclick="showPopupForCred()" class="credentials-btn">See Credentials</button>
               <script>
@@ -300,7 +307,8 @@
           <div class="contact-info">
               <h1>Get in touch <i class="uil uil-corner-right-down"></i></h1>
               <p><i class="uil uil-envelope"></i> Email: salmansadi1010@gmail.com</p>
-              <p><i class="uil uil-phone"></i> Phone: +880 1521763281</p>
+              <p><i class="uil uil-phone"></i> Phone: +880 1720-983798</p>
+              <p><i class="uil uil-map-marker"></i> Location: 50 East Basabo, Sabujbagh, Dhaka-1214</p>
           </div>
         </div>
         <div class="col">
@@ -395,7 +403,7 @@
           </a>
         </div>
       </div>
-      <p>Copyright © 2025 SADI. All rights reserved</p>
+      <p>Copyright © 2026 SADI. All rights reserved</p>
     </div>
   </section>
   <!-- End Footer -->
